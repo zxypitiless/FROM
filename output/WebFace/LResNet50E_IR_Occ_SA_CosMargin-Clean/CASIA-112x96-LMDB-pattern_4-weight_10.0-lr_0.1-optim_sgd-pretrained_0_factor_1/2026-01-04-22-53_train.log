@@ -1,0 +1,2 @@
+[2026-01-04 22:53:27,897] Using single GPU: 0 (NVIDIA GeForce RTX 5060)
+[2026-01-04 22:53:27,898] Found latest checkpoint in train_checkpoints: output\train_checkpoints\2026-01-04-22-05\checkpoint_epoch39_iter7500.pth.tar

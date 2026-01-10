@@ -1,0 +1,398 @@
+[2026-01-03 21:03:12,539] Using single GPU: 0 (NVIDIA GeForce RTX 5060)
+[2026-01-03 21:03:13,148] load checkpoint output\WebFace\LResNet50E_IR_Occ_CBAM_CosMargin-Clean\CASIA-112x96-LMDB-pattern_4-weight_10.0-lr_0.1-optim_sgd-pretrained_0_factor_1\checkpoint.pth.tar (epoch 4)
+[2026-01-03 21:03:13,150] Configs: 
+{
+    "CUDNN": {
+        "BENCHMARK": true,
+        "DETERMINISTIC": false,
+        "ENABLED": true
+    },
+    "DATASET": {
+        "IS_GRAY": false,
+        "LFW_CLASS": 6000,
+        "LFW_OCC_PATH": "data/datasets/lfw-occ/lfw-112X96-factor2.0/",
+        "LFW_PAIRS": "data/datasets/lfw-occ/pairs.txt",
+        "LFW_PATH": "data/datasets/lfw-occ/lfw-112X96/",
+        "LMDB_FILE": "data/datasets/CASIA-112x96-LMDB.lmdb",
+        "MFR2_PAIRS": "data/datasets/pairs.txt",
+        "MFR2_PATH": "data/datasets/MFR2_Align_112x96/",
+        "NUM_CLASS": 10572,
+        "OLFW_PAIRS": "data/datasets/O_LFW/O_O_Align_112x96/O_O_Flag_LR.txt",
+        "OLFW_PATH": "data/datasets/O_LFW/O_O_Align_112x96/",
+        "RMFD_PAIRS": "data/datasets/RMFD/masked_pairs.txt",
+        "RMFD_PATH": "data/datasets/RMFD/masked_whn_algin_112x96_clean/",
+        "ROOT": "data/datasets/",
+        "ROT_FACTOR": 0,
+        "SCALE_FACTOR": 0,
+        "TEST_DATASET": "LFW",
+        "TRAIN_DATASET": "WebFace"
+    },
+    "LOSS": {
+        "TYPE": "CosMargin",
+        "WEIGHT_DIFF": 10,
+        "WEIGHT_MASK": 100,
+        "WEIGHT_PRED": 10.0
+    },
+    "NETWORK": {
+        "FACTOR": 1,
+        "IMAGE_SIZE": [
+            112,
+            96
+        ],
+        "PRETRAINED": "",
+        "WEIGHT_FC": "",
+        "WEIGHT_MODEL": ""
+    },
+    "TEST": {
+        "BATCH_SIZE": 512,
+        "MODE": "Clean",
+        "MODEL_FILE": "",
+        "SHUFFLE": false,
+        "STATE": "",
+        "WORKERS": 8
+    },
+    "TRAIN": {
+        "ABLATION": false,
+        "BACKBONE_MODEL": "LResNet50E_IR",
+        "BATCH_SIZE": 64,
+        "BINARY_THRES": 0,
+        "END_EPOCH": 40,
+        "GAMMA1": 0.99,
+        "GAMMA2": 0.0,
+        "GPUS": "0,1,2,3,4,5,6,7",
+        "IOU": [
+            0.2,
+            0.8
+        ],
+        "LOG_DIR": "log",
+        "LR": 0.1,
+        "LR_FACTOR": 0.1,
+        "LR_FREEZE": 0.1,
+        "LR_STEP": [
+            15,
+            30
+        ],
+        "MODE": "Clean",
+        "MODEL": "LResNet50E_IR_Occ_CBAM",
+        "MOMENTUM": 0.9,
+        "NESTEROV": false,
+        "NUM_MASK": 101,
+        "OPTIMIZER": "sgd",
+        "OUTPUT_DIR": "output",
+        "PATTERN": 4,
+        "PRINT_FREQ": 100,
+        "RESUME": true,
+        "RESUME_FC": "",
+        "SHUFFLE": true,
+        "SOFT_BINARY": 0,
+        "START_EPOCH": 0,
+        "WD": 0.0005,
+        "WORKERS": 8
+    }
+}
+[2026-01-03 21:03:13,152] Args: 
+{
+    "batch_size": null,
+    "binary_thres": null,
+    "cfg": "experiments/CASIA-112x96-LMDB.yaml",
+    "debug": 0,
+    "factor": null,
+    "frequent": 100,
+    "gpus": null,
+    "loss": null,
+    "lr": null,
+    "model": "LResNet50E_IR_Occ_CBAM",
+    "optim": null,
+    "pattern": null,
+    "pretrained": null,
+    "ratio": 4,
+    "soft_binary": null,
+    "weight_pred": null,
+    "workers": null
+}
+[2026-01-03 21:03:15,197] length of train Database: 490623  Batches: 7666
+[2026-01-03 21:03:15,197] Number of Identities: 10572
+[2026-01-03 21:03:15,198] ============================================================
+[2026-01-03 21:03:15,198] Starting training loop...
+[2026-01-03 21:03:15,198] Total epochs: 36
+[2026-01-03 21:03:15,198] Batch size: 64
+[2026-01-03 21:03:15,198] DataLoader workers: 0, pin_memory: False
+[2026-01-03 21:03:15,198] ============================================================
+[2026-01-03 21:03:15,199] 
+============================================================
+[2026-01-03 21:03:15,199] [Epoch 4/39] Starting...
+[2026-01-03 21:03:15,199] ============================================================
+[2026-01-03 21:03:15,201] [Epoch 4] Starting training, total batches: 7666
+[2026-01-03 21:03:15,202] [Epoch 4] Device: cuda:0
+[2026-01-03 21:03:15,202] [Epoch 4] GPU cache will be cleared every 100 batches
+[2026-01-03 21:03:15,443] [Epoch 4] Loading first batch...
+[2026-01-03 21:03:15,444] [Epoch 4] Data loaded! Shape: torch.Size([64, 3, 112, 96]), Time: 0.00s
+[2026-01-03 21:03:15,446] [Epoch 4] Data moved to device! Time: 0.00s
+[2026-01-03 21:03:15,446] [Epoch 4] Starting model forward pass...
+[2026-01-03 21:03:17,411] [Epoch 4] Model forward pass completed! Time: 1.96s
+[2026-01-03 21:03:17,411] [Epoch 4] Computing classifier output...
+[2026-01-03 21:03:17,490] [Epoch 4] Loss computed! Loss: 12.4773, Time: 0.08s
+[2026-01-03 21:03:17,491] [Epoch 4] Starting backward pass...
+[2026-01-03 21:03:17,491] [Epoch 4] Optimizer zero_grad completed! Time: 0.00s
+[2026-01-03 21:03:17,491] [Epoch 4] Starting loss.backward()...
+[2026-01-03 21:03:19,911] [Epoch 4] Backward pass completed! Time: 2.42s
+[2026-01-03 21:03:19,912] [Epoch 4] Starting optimizer.step()...
+[2026-01-03 21:03:19,938] [Epoch 4] Optimizer step completed! Time: 0.03s
+[2026-01-03 21:03:19,941] [Epoch 4] First batch completed! Loss: 12.4773, Processing batch 1/7666...
+[2026-01-03 21:03:19,941] [Epoch 4] Total time for first batch: 4.74s
+[2026-01-03 21:03:38,890] Train Epoch: 4 [036/7666 (0%)]30700, Loss: 12.174225, Acc: 0.0000, Elapsed time: 23.6887s, Batches/s 1.5619 Margin: 0.35, Scale: 30.00
+[2026-01-03 21:04:22,247] Train Epoch: 4 [136/7666 (2%)]30800, Loss: 12.234469, Acc: 0.0000, Elapsed time: 43.3488s, Batches/s 2.3069 Margin: 0.35, Scale: 30.00
+[2026-01-03 21:04:52,558] Train Epoch: 4 [236/7666 (3%)]30900, Loss: 12.236773, Acc: 0.0312, Elapsed time: 30.3058s, Batches/s 3.2997 Margin: 0.35, Scale: 30.00
+[2026-01-03 21:05:23,312] Train Epoch: 4 [336/7666 (4%)]31000, Loss: 12.189186, Acc: 0.0000, Elapsed time: 30.7504s, Batches/s 3.2520 Margin: 0.35, Scale: 30.00
+[2026-01-03 21:05:50,776] Train Epoch: 4 [436/7666 (6%)]31100, Loss: 12.280294, Acc: 0.0000, Elapsed time: 27.4598s, Batches/s 3.6417 Margin: 0.35, Scale: 30.00
+[2026-01-03 21:06:07,526] [Epoch 4] GPU cache cleared at batch 500
+[2026-01-03 21:06:18,310] Train Epoch: 4 [536/7666 (7%)]31200, Loss: 12.272909, Acc: 0.0000, Elapsed time: 27.5295s, Batches/s 3.6325 Margin: 0.35, Scale: 30.00
+[2026-01-03 21:06:45,968] Train Epoch: 4 [636/7666 (8%)]31300, Loss: 12.470374, Acc: 0.0000, Elapsed time: 27.6537s, Batches/s 3.6162 Margin: 0.35, Scale: 30.00
+[2026-01-03 21:07:18,470] Train Epoch: 4 [736/7666 (10%)]31400, Loss: 12.448109, Acc: 0.0156, Elapsed time: 32.4973s, Batches/s 3.0772 Margin: 0.35, Scale: 30.00
+[2026-01-03 21:07:54,342] Train Epoch: 4 [836/7666 (11%)]31500, Loss: 12.392959, Acc: 0.0156, Elapsed time: 35.8684s, Batches/s 2.7880 Margin: 0.35, Scale: 30.00
+[2026-01-03 21:08:21,956] Train Epoch: 4 [936/7666 (12%)]31600, Loss: 12.497285, Acc: 0.0312, Elapsed time: 27.6084s, Batches/s 3.6221 Margin: 0.35, Scale: 30.00
+[2026-01-03 21:08:39,252] [Epoch 4] GPU cache cleared at batch 1000
+[2026-01-03 21:08:50,286] Train Epoch: 4 [1036/7666 (14%)]31700, Loss: 12.534874, Acc: 0.0156, Elapsed time: 28.3253s, Batches/s 3.5304 Margin: 0.35, Scale: 30.00
+[2026-01-03 21:09:16,901] Train Epoch: 4 [1136/7666 (15%)]31800, Loss: 12.418011, Acc: 0.0000, Elapsed time: 26.6104s, Batches/s 3.7579 Margin: 0.35, Scale: 30.00
+[2026-01-03 21:09:43,228] Train Epoch: 4 [1236/7666 (16%)]31900, Loss: 12.445539, Acc: 0.0000, Elapsed time: 26.3218s, Batches/s 3.7991 Margin: 0.35, Scale: 30.00
+[2026-01-03 21:10:09,748] Train Epoch: 4 [1336/7666 (17%)]32000, Loss: 12.506222, Acc: 0.0000, Elapsed time: 26.5167s, Batches/s 3.7712 Margin: 0.35, Scale: 30.00
+[2026-01-03 21:10:36,436] Train Epoch: 4 [1436/7666 (19%)]32100, Loss: 12.462311, Acc: 0.0000, Elapsed time: 26.6827s, Batches/s 3.7477 Margin: 0.35, Scale: 30.00
+[2026-01-03 21:10:53,296] [Epoch 4] GPU cache cleared at batch 1500
+[2026-01-03 21:11:05,330] Train Epoch: 4 [1536/7666 (20%)]32200, Loss: 12.644956, Acc: 0.0000, Elapsed time: 28.8899s, Batches/s 3.4614 Margin: 0.35, Scale: 30.00
+[2026-01-03 21:11:31,721] Train Epoch: 4 [1636/7666 (21%)]32300, Loss: 12.588691, Acc: 0.0000, Elapsed time: 26.3864s, Batches/s 3.7898 Margin: 0.35, Scale: 30.00
+[2026-01-03 21:11:57,998] Train Epoch: 4 [1736/7666 (23%)]32400, Loss: 12.555587, Acc: 0.0156, Elapsed time: 26.2706s, Batches/s 3.8065 Margin: 0.35, Scale: 30.00
+[2026-01-03 21:12:24,345] Train Epoch: 4 [1836/7666 (24%)]32500, Loss: 12.457170, Acc: 0.0000, Elapsed time: 26.3435s, Batches/s 3.7960 Margin: 0.35, Scale: 30.00
+[2026-01-03 21:12:50,778] Train Epoch: 4 [1936/7666 (25%)]32600, Loss: 12.667958, Acc: 0.0000, Elapsed time: 26.4280s, Batches/s 3.7839 Margin: 0.35, Scale: 30.00
+[2026-01-03 21:13:07,534] [Epoch 4] GPU cache cleared at batch 2000
+[2026-01-03 21:13:19,408] Train Epoch: 4 [2036/7666 (27%)]32700, Loss: 12.588137, Acc: 0.0000, Elapsed time: 28.6262s, Batches/s 3.4933 Margin: 0.35, Scale: 30.00
+[2026-01-03 21:13:45,691] Train Epoch: 4 [2136/7666 (28%)]32800, Loss: 12.553360, Acc: 0.0156, Elapsed time: 26.2788s, Batches/s 3.8053 Margin: 0.35, Scale: 30.00
+[2026-01-03 21:14:14,616] Train Epoch: 4 [2236/7666 (29%)]32900, Loss: 12.571380, Acc: 0.0156, Elapsed time: 28.9203s, Batches/s 3.4578 Margin: 0.35, Scale: 30.00
+[2026-01-03 21:14:45,737] Train Epoch: 4 [2336/7666 (30%)]33000, Loss: 12.484138, Acc: 0.0000, Elapsed time: 31.1170s, Batches/s 3.2137 Margin: 0.35, Scale: 30.00
+[2026-01-03 21:15:12,048] Train Epoch: 4 [2436/7666 (32%)]33100, Loss: 12.490309, Acc: 0.0000, Elapsed time: 26.3071s, Batches/s 3.8013 Margin: 0.35, Scale: 30.00
+[2026-01-03 21:15:28,522] [Epoch 4] GPU cache cleared at batch 2500
+[2026-01-03 21:15:39,142] Train Epoch: 4 [2536/7666 (33%)]33200, Loss: 12.605011, Acc: 0.0156, Elapsed time: 27.0883s, Batches/s 3.6916 Margin: 0.35, Scale: 30.00
+[2026-01-03 21:16:05,399] Train Epoch: 4 [2636/7666 (34%)]33300, Loss: 12.476714, Acc: 0.0000, Elapsed time: 26.2525s, Batches/s 3.8092 Margin: 0.35, Scale: 30.00
+[2026-01-03 21:16:31,703] Train Epoch: 4 [2736/7666 (36%)]33400, Loss: 12.423448, Acc: 0.0000, Elapsed time: 26.2998s, Batches/s 3.8023 Margin: 0.35, Scale: 30.00
+[2026-01-03 21:16:57,988] Train Epoch: 4 [2836/7666 (37%)]33500, Loss: 12.646398, Acc: 0.0000, Elapsed time: 26.2807s, Batches/s 3.8051 Margin: 0.35, Scale: 30.00
+[2026-01-03 21:17:24,212] Train Epoch: 4 [2936/7666 (38%)]33600, Loss: 12.712048, Acc: 0.0156, Elapsed time: 26.2199s, Batches/s 3.8139 Margin: 0.35, Scale: 30.00
+[2026-01-03 21:17:40,732] [Epoch 4] GPU cache cleared at batch 3000
+[2026-01-03 21:17:51,306] Train Epoch: 4 [3036/7666 (40%)]33700, Loss: 12.688399, Acc: 0.0000, Elapsed time: 27.0898s, Batches/s 3.6914 Margin: 0.35, Scale: 30.00
+[2026-01-03 21:18:17,679] Train Epoch: 4 [3136/7666 (41%)]33800, Loss: 12.478684, Acc: 0.0000, Elapsed time: 26.3695s, Batches/s 3.7923 Margin: 0.35, Scale: 30.00
+[2026-01-03 21:18:44,050] Train Epoch: 4 [3236/7666 (42%)]33900, Loss: 12.425094, Acc: 0.0000, Elapsed time: 26.3674s, Batches/s 3.7926 Margin: 0.35, Scale: 30.00
+[2026-01-03 21:19:10,348] Train Epoch: 4 [3336/7666 (44%)]34000, Loss: 12.518487, Acc: 0.0000, Elapsed time: 26.2921s, Batches/s 3.8034 Margin: 0.35, Scale: 30.00
+[2026-01-03 21:19:36,686] Train Epoch: 4 [3436/7666 (45%)]34100, Loss: 12.565732, Acc: 0.0000, Elapsed time: 26.3347s, Batches/s 3.7973 Margin: 0.35, Scale: 30.00
+[2026-01-03 21:19:53,275] [Epoch 4] GPU cache cleared at batch 3500
+[2026-01-03 21:20:04,573] Train Epoch: 4 [3536/7666 (46%)]34200, Loss: 12.554914, Acc: 0.0000, Elapsed time: 27.8831s, Batches/s 3.5864 Margin: 0.35, Scale: 30.00
+[2026-01-03 21:20:31,805] Train Epoch: 4 [3636/7666 (47%)]34300, Loss: 12.615213, Acc: 0.0000, Elapsed time: 27.2267s, Batches/s 3.6729 Margin: 0.35, Scale: 30.00
+[2026-01-03 21:20:59,181] Train Epoch: 4 [3736/7666 (49%)]34400, Loss: 12.488195, Acc: 0.0000, Elapsed time: 27.3714s, Batches/s 3.6534 Margin: 0.35, Scale: 30.00
+[2026-01-03 21:21:25,517] Train Epoch: 4 [3836/7666 (50%)]34500, Loss: 12.566799, Acc: 0.0000, Elapsed time: 26.3319s, Batches/s 3.7977 Margin: 0.35, Scale: 30.00
+[2026-01-03 21:21:51,852] Train Epoch: 4 [3936/7666 (51%)]34600, Loss: 12.530635, Acc: 0.0156, Elapsed time: 26.3302s, Batches/s 3.7979 Margin: 0.35, Scale: 30.00
+[2026-01-03 21:22:08,531] [Epoch 4] GPU cache cleared at batch 4000
+[2026-01-03 21:22:19,671] Train Epoch: 4 [4036/7666 (53%)]34700, Loss: 12.555191, Acc: 0.0000, Elapsed time: 27.8023s, Batches/s 3.5968 Margin: 0.35, Scale: 30.00
+[2026-01-03 21:22:46,019] Train Epoch: 4 [4136/7666 (54%)]34800, Loss: 12.413522, Acc: 0.0000, Elapsed time: 26.3441s, Batches/s 3.7959 Margin: 0.35, Scale: 30.00
+[2026-01-03 21:23:12,539] Train Epoch: 4 [4236/7666 (55%)]34900, Loss: 12.393086, Acc: 0.0000, Elapsed time: 26.5140s, Batches/s 3.7716 Margin: 0.35, Scale: 30.00
+[2026-01-03 21:23:38,856] Train Epoch: 4 [4336/7666 (57%)]35000, Loss: 12.422422, Acc: 0.0000, Elapsed time: 26.3120s, Batches/s 3.8005 Margin: 0.35, Scale: 30.00
+[2026-01-03 21:24:05,248] Train Epoch: 4 [4436/7666 (58%)]35100, Loss: 12.513847, Acc: 0.0000, Elapsed time: 26.3884s, Batches/s 3.7895 Margin: 0.35, Scale: 30.00
+[2026-01-03 21:24:21,761] [Epoch 4] GPU cache cleared at batch 4500
+[2026-01-03 21:24:35,098] Train Epoch: 4 [4536/7666 (59%)]35200, Loss: 12.610956, Acc: 0.0000, Elapsed time: 29.8444s, Batches/s 3.3507 Margin: 0.35, Scale: 30.00
+[2026-01-03 21:25:06,061] Train Epoch: 4 [4636/7666 (60%)]35300, Loss: 12.560094, Acc: 0.0000, Elapsed time: 30.9597s, Batches/s 3.2300 Margin: 0.35, Scale: 30.00
+[2026-01-03 21:25:32,389] Train Epoch: 4 [4736/7666 (62%)]35400, Loss: 12.528956, Acc: 0.0000, Elapsed time: 26.3223s, Batches/s 3.7991 Margin: 0.35, Scale: 30.00
+[2026-01-03 21:25:58,691] Train Epoch: 4 [4836/7666 (63%)]35500, Loss: 12.450366, Acc: 0.0000, Elapsed time: 26.2965s, Batches/s 3.8028 Margin: 0.35, Scale: 30.00
+[2026-01-03 21:26:29,960] Train Epoch: 4 [4936/7666 (64%)]35600, Loss: 12.477600, Acc: 0.0000, Elapsed time: 31.2257s, Batches/s 3.2025 Margin: 0.35, Scale: 30.00
+[2026-01-03 21:26:54,540] [Epoch 4] GPU cache cleared at batch 5000
+[2026-01-03 21:27:06,728] Train Epoch: 4 [5036/7666 (66%)]35700, Loss: 12.548413, Acc: 0.0000, Elapsed time: 36.7637s, Batches/s 2.7201 Margin: 0.35, Scale: 30.00
+[2026-01-03 21:27:33,192] Train Epoch: 4 [5136/7666 (67%)]35800, Loss: 12.623168, Acc: 0.0000, Elapsed time: 26.4600s, Batches/s 3.7793 Margin: 0.35, Scale: 30.00
+[2026-01-03 21:27:59,649] Train Epoch: 4 [5236/7666 (68%)]35900, Loss: 12.452653, Acc: 0.0000, Elapsed time: 26.4526s, Batches/s 3.7803 Margin: 0.35, Scale: 30.00
+[2026-01-03 21:28:25,877] Train Epoch: 4 [5336/7666 (70%)]36000, Loss: 12.465237, Acc: 0.0156, Elapsed time: 26.2241s, Batches/s 3.8133 Margin: 0.35, Scale: 30.00
+[2026-01-03 21:28:52,160] Train Epoch: 4 [5436/7666 (71%)]36100, Loss: 12.543579, Acc: 0.0000, Elapsed time: 26.2786s, Batches/s 3.8054 Margin: 0.35, Scale: 30.00
+[2026-01-03 21:29:08,783] [Epoch 4] GPU cache cleared at batch 5500
+[2026-01-03 21:29:26,913] Train Epoch: 4 [5536/7666 (72%)]36200, Loss: 12.552746, Acc: 0.0000, Elapsed time: 34.7477s, Batches/s 2.8779 Margin: 0.35, Scale: 30.00
+[2026-01-03 21:30:09,311] Train Epoch: 4 [5636/7666 (74%)]36300, Loss: 12.372152, Acc: 0.0000, Elapsed time: 42.3941s, Batches/s 2.3588 Margin: 0.35, Scale: 30.00
+[2026-01-03 21:30:47,657] Train Epoch: 4 [5736/7666 (75%)]36400, Loss: 12.489259, Acc: 0.0000, Elapsed time: 38.3409s, Batches/s 2.6082 Margin: 0.35, Scale: 30.00
+[2026-01-03 21:31:17,855] Train Epoch: 4 [5836/7666 (76%)]36500, Loss: 12.419546, Acc: 0.0000, Elapsed time: 30.1935s, Batches/s 3.3120 Margin: 0.35, Scale: 30.00
+[2026-01-03 21:31:44,172] Train Epoch: 4 [5936/7666 (77%)]36600, Loss: 12.393669, Acc: 0.0000, Elapsed time: 26.3131s, Batches/s 3.8004 Margin: 0.35, Scale: 30.00
+[2026-01-03 21:32:00,765] [Epoch 4] GPU cache cleared at batch 6000
+[2026-01-03 21:32:11,960] Train Epoch: 4 [6036/7666 (79%)]36700, Loss: 12.524640, Acc: 0.0000, Elapsed time: 27.7840s, Batches/s 3.5992 Margin: 0.35, Scale: 30.00
+[2026-01-03 21:32:38,361] Train Epoch: 4 [6136/7666 (80%)]36800, Loss: 12.420268, Acc: 0.0156, Elapsed time: 26.3959s, Batches/s 3.7885 Margin: 0.35, Scale: 30.00
+[2026-01-03 21:33:04,755] Train Epoch: 4 [6236/7666 (81%)]36900, Loss: 12.623493, Acc: 0.0000, Elapsed time: 26.3891s, Batches/s 3.7894 Margin: 0.35, Scale: 30.00
+[2026-01-03 21:33:31,137] Train Epoch: 4 [6336/7666 (83%)]37000, Loss: 12.563981, Acc: 0.0000, Elapsed time: 26.3786s, Batches/s 3.7909 Margin: 0.35, Scale: 30.00
+[2026-01-03 21:33:57,536] Train Epoch: 4 [6436/7666 (84%)]37100, Loss: 12.433978, Acc: 0.0000, Elapsed time: 26.3937s, Batches/s 3.7888 Margin: 0.35, Scale: 30.00
+[2026-01-03 21:34:14,180] [Epoch 4] GPU cache cleared at batch 6500
+[2026-01-03 21:34:24,925] Train Epoch: 4 [6536/7666 (85%)]37200, Loss: 12.508191, Acc: 0.0000, Elapsed time: 27.3830s, Batches/s 3.6519 Margin: 0.35, Scale: 30.00
+[2026-01-03 21:34:51,341] Train Epoch: 4 [6636/7666 (87%)]37300, Loss: 12.451714, Acc: 0.0156, Elapsed time: 26.4124s, Batches/s 3.7861 Margin: 0.35, Scale: 30.00
+[2026-01-03 21:35:17,677] Train Epoch: 4 [6736/7666 (88%)]37400, Loss: 12.560000, Acc: 0.0000, Elapsed time: 26.3318s, Batches/s 3.7977 Margin: 0.35, Scale: 30.00
+[2026-01-03 21:35:44,115] Train Epoch: 4 [6836/7666 (89%)]37500, Loss: 12.570060, Acc: 0.0000, Elapsed time: 26.4336s, Batches/s 3.7831 Margin: 0.35, Scale: 30.00
+[2026-01-03 21:36:10,602] Train Epoch: 4 [6936/7666 (90%)]37600, Loss: 12.375408, Acc: 0.0000, Elapsed time: 26.4829s, Batches/s 3.7760 Margin: 0.35, Scale: 30.00
+[2026-01-03 21:36:27,223] [Epoch 4] GPU cache cleared at batch 7000
+[2026-01-03 21:36:38,030] Train Epoch: 4 [7036/7666 (92%)]37700, Loss: 12.429241, Acc: 0.0000, Elapsed time: 27.4242s, Batches/s 3.6464 Margin: 0.35, Scale: 30.00
+[2026-01-03 21:37:05,360] Train Epoch: 4 [7136/7666 (93%)]37800, Loss: 12.560020, Acc: 0.0000, Elapsed time: 27.3247s, Batches/s 3.6597 Margin: 0.35, Scale: 30.00
+[2026-01-03 21:37:33,019] Train Epoch: 4 [7236/7666 (94%)]37900, Loss: 12.497767, Acc: 0.0000, Elapsed time: 27.6540s, Batches/s 3.6161 Margin: 0.35, Scale: 30.00
+[2026-01-03 21:37:59,659] Train Epoch: 4 [7336/7666 (96%)]38000, Loss: 12.634587, Acc: 0.0000, Elapsed time: 26.6353s, Batches/s 3.7544 Margin: 0.35, Scale: 30.00
+[2026-01-03 21:38:26,085] Train Epoch: 4 [7436/7666 (97%)]38100, Loss: 12.580152, Acc: 0.0156, Elapsed time: 26.4209s, Batches/s 3.7849 Margin: 0.35, Scale: 30.00
+[2026-01-03 21:38:42,714] [Epoch 4] GPU cache cleared at batch 7500
+[2026-01-03 21:38:53,698] Train Epoch: 4 [7536/7666 (98%)]38200, Loss: 12.463397, Acc: 0.0000, Elapsed time: 27.6094s, Batches/s 3.6220 Margin: 0.35, Scale: 30.00
+[2026-01-03 21:39:20,161] Train Epoch: 4 [7636/7666 (100%)]38300, Loss: 12.608022, Acc: 0.0000, Elapsed time: 26.4577s, Batches/s 3.7796 Margin: 0.35, Scale: 30.00
+[2026-01-03 21:39:31,248] [Epoch 4] GPU cache cleared after training
+[2026-01-03 21:39:31,248] [Epoch 4] Training completed, starting evaluation...
+[2026-01-03 21:39:31,249] [Eval] Starting evaluation, total pairs: 6000, batches: 12
+[2026-01-03 21:39:32,857] [Eval] Processing batch 1/12, progress: 0/6000
+[2026-01-03 21:46:17,691] [Eval] Processing batch 12/12, progress: 5632/6000
+[2026-01-03 21:46:53,356] [Eval] Feature extraction completed, time: 442.11s
+[2026-01-03 21:47:11,427] Clean_LFW_ACC=0.9440 std=0.0105 thd=0.4250 time_used=7.6696 mins
+[2026-01-03 21:47:29,029] Occ_LFW_ACC=0.7273 std=0.0251 thd=0.2690 time_used=7.9630 mins
+[2026-01-03 21:47:29,034] Occ: far 0.0001 leads to tar 0.0400
+[2026-01-03 21:47:29,039] [Epoch 4] Evaluation completed: Clean Acc: 0.9440, Occ Acc: 0.7273
+[2026-01-03 21:47:29,097] [Epoch 4] GPU cache cleared after evaluation
+[2026-01-03 21:47:29,097] current best accuracy 0.94400
+[2026-01-03 21:47:29,098] saving checkpoint to output\WebFace\LResNet50E_IR_Occ_CBAM_CosMargin-Clean\CASIA-112x96-LMDB-pattern_4-weight_10.0-lr_0.1-optim_sgd-pretrained_0_factor_1
+[2026-01-03 21:47:30,429] [Epoch 4] Checkpoint saved, time: 1.33s
+[2026-01-03 21:47:30,429] 
+============================================================
+[2026-01-03 21:47:30,429] [Epoch 5/39] Starting...
+[2026-01-03 21:47:30,430] ============================================================
+[2026-01-03 21:47:30,432] [Epoch 5] Starting training, total batches: 7666
+[2026-01-03 21:47:30,432] [Epoch 5] Device: cuda:0
+[2026-01-03 21:47:30,432] [Epoch 5] GPU cache will be cleared every 100 batches
+[2026-01-03 21:47:30,625] [Epoch 5] Loading first batch...
+[2026-01-03 21:47:30,625] [Epoch 5] Data loaded! Shape: torch.Size([64, 3, 112, 96]), Time: 0.00s
+[2026-01-03 21:47:30,627] [Epoch 5] Data moved to device! Time: 0.00s
+[2026-01-03 21:47:30,627] [Epoch 5] Starting model forward pass...
+[2026-01-03 21:47:30,688] [Epoch 5] Model forward pass completed! Time: 0.06s
+[2026-01-03 21:47:30,689] [Epoch 5] Computing classifier output...
+[2026-01-03 21:47:31,388] [Epoch 5] Loss computed! Loss: 11.9843, Time: 0.70s
+[2026-01-03 21:47:31,388] [Epoch 5] Starting backward pass...
+[2026-01-03 21:47:31,390] [Epoch 5] Optimizer zero_grad completed! Time: 0.00s
+[2026-01-03 21:47:31,390] [Epoch 5] Starting loss.backward()...
+[2026-01-03 21:47:31,433] [Epoch 5] Backward pass completed! Time: 0.04s
+[2026-01-03 21:47:31,433] [Epoch 5] Starting optimizer.step()...
+[2026-01-03 21:47:31,440] [Epoch 5] Optimizer step completed! Time: 0.01s
+[2026-01-03 21:47:32,061] [Epoch 5] First batch completed! Loss: 11.9843, Processing batch 1/7666...
+[2026-01-03 21:47:32,061] [Epoch 5] Total time for first batch: 1.63s
+[2026-01-03 21:47:53,332] Train Epoch: 5 [070/7666 (1%)]38400, Loss: 12.011563, Acc: 0.0156, Elapsed time: 22.8998s, Batches/s 3.1005 Margin: 0.35, Scale: 30.00
+[2026-01-03 21:48:20,589] Train Epoch: 5 [170/7666 (2%)]38500, Loss: 12.164014, Acc: 0.0156, Elapsed time: 27.2523s, Batches/s 3.6694 Margin: 0.35, Scale: 30.00
+[2026-01-03 21:48:47,586] Train Epoch: 5 [270/7666 (4%)]38600, Loss: 12.235422, Acc: 0.0156, Elapsed time: 26.9919s, Batches/s 3.7048 Margin: 0.35, Scale: 30.00
+[2026-01-03 21:49:14,386] Train Epoch: 5 [370/7666 (5%)]38700, Loss: 12.245066, Acc: 0.0000, Elapsed time: 26.7947s, Batches/s 3.7321 Margin: 0.35, Scale: 30.00
+[2026-01-03 21:49:41,012] Train Epoch: 5 [470/7666 (6%)]38800, Loss: 12.265377, Acc: 0.0000, Elapsed time: 26.6217s, Batches/s 3.7563 Margin: 0.35, Scale: 30.00
+[2026-01-03 21:49:48,780] [Epoch 5] GPU cache cleared at batch 500
+[2026-01-03 21:50:08,540] Train Epoch: 5 [570/7666 (7%)]38900, Loss: 12.158684, Acc: 0.0000, Elapsed time: 27.5239s, Batches/s 3.6332 Margin: 0.35, Scale: 30.00
+[2026-01-03 21:50:35,516] Train Epoch: 5 [670/7666 (9%)]39000, Loss: 12.357279, Acc: 0.0000, Elapsed time: 26.9724s, Batches/s 3.7075 Margin: 0.35, Scale: 30.00
+[2026-01-03 21:51:03,219] Train Epoch: 5 [770/7666 (10%)]39100, Loss: 12.269840, Acc: 0.0000, Elapsed time: 27.6988s, Batches/s 3.6103 Margin: 0.35, Scale: 30.00
+[2026-01-03 21:51:29,957] Train Epoch: 5 [870/7666 (11%)]39200, Loss: 12.326631, Acc: 0.0000, Elapsed time: 26.7333s, Batches/s 3.7407 Margin: 0.35, Scale: 30.00
+[2026-01-03 21:51:56,704] Train Epoch: 5 [970/7666 (13%)]39300, Loss: 12.455307, Acc: 0.0000, Elapsed time: 26.7431s, Batches/s 3.7393 Margin: 0.35, Scale: 30.00
+[2026-01-03 21:52:04,472] [Epoch 5] GPU cache cleared at batch 1000
+[2026-01-03 21:52:24,775] Train Epoch: 5 [1070/7666 (14%)]39400, Loss: 12.462511, Acc: 0.0156, Elapsed time: 28.0666s, Batches/s 3.5630 Margin: 0.35, Scale: 30.00
+[2026-01-03 21:52:51,420] Train Epoch: 5 [1170/7666 (15%)]39500, Loss: 12.340320, Acc: 0.0000, Elapsed time: 26.6409s, Batches/s 3.7536 Margin: 0.35, Scale: 30.00
+[2026-01-03 21:53:18,301] Train Epoch: 5 [1270/7666 (17%)]39600, Loss: 12.421139, Acc: 0.0156, Elapsed time: 26.8758s, Batches/s 3.7208 Margin: 0.35, Scale: 30.00
+[2026-01-03 21:53:45,209] Train Epoch: 5 [1370/7666 (18%)]39700, Loss: 12.593011, Acc: 0.0000, Elapsed time: 26.9034s, Batches/s 3.7170 Margin: 0.35, Scale: 30.00
+[2026-01-03 21:54:11,866] Train Epoch: 5 [1470/7666 (19%)]39800, Loss: 12.371129, Acc: 0.0000, Elapsed time: 26.6531s, Batches/s 3.7519 Margin: 0.35, Scale: 30.00
+[2026-01-03 21:54:19,790] [Epoch 5] GPU cache cleared at batch 1500
+[2026-01-03 21:54:40,781] Train Epoch: 5 [1570/7666 (20%)]39900, Loss: 12.535313, Acc: 0.0000, Elapsed time: 28.9097s, Batches/s 3.4590 Margin: 0.35, Scale: 30.00
+[2026-01-03 21:55:07,829] Train Epoch: 5 [1670/7666 (22%)]40000, Loss: 12.422669, Acc: 0.0000, Elapsed time: 27.0433s, Batches/s 3.6978 Margin: 0.35, Scale: 30.00
+[2026-01-03 21:55:35,372] Train Epoch: 5 [1770/7666 (23%)]40100, Loss: 12.482164, Acc: 0.0000, Elapsed time: 27.5375s, Batches/s 3.6314 Margin: 0.35, Scale: 30.00
+[2026-01-03 21:56:02,925] Train Epoch: 5 [1870/7666 (24%)]40200, Loss: 12.464094, Acc: 0.0000, Elapsed time: 27.5477s, Batches/s 3.6301 Margin: 0.35, Scale: 30.00
+[2026-01-03 21:56:29,743] Train Epoch: 5 [1970/7666 (26%)]40300, Loss: 12.432498, Acc: 0.0000, Elapsed time: 26.8128s, Batches/s 3.7296 Margin: 0.35, Scale: 30.00
+[2026-01-03 21:56:37,575] [Epoch 5] GPU cache cleared at batch 2000
+[2026-01-03 21:56:57,345] Train Epoch: 5 [2070/7666 (27%)]40400, Loss: 12.384318, Acc: 0.0000, Elapsed time: 27.5972s, Batches/s 3.6236 Margin: 0.35, Scale: 30.00
+[2026-01-03 21:57:23,961] Train Epoch: 5 [2170/7666 (28%)]40500, Loss: 12.520704, Acc: 0.0312, Elapsed time: 26.6121s, Batches/s 3.7577 Margin: 0.35, Scale: 30.00
+[2026-01-03 21:57:50,626] Train Epoch: 5 [2270/7666 (30%)]40600, Loss: 12.541654, Acc: 0.0000, Elapsed time: 26.6599s, Batches/s 3.7509 Margin: 0.35, Scale: 30.00
+[2026-01-03 21:58:17,437] Train Epoch: 5 [2370/7666 (31%)]40700, Loss: 12.526916, Acc: 0.0000, Elapsed time: 26.8071s, Batches/s 3.7304 Margin: 0.35, Scale: 30.00
+[2026-01-03 21:58:44,326] Train Epoch: 5 [2470/7666 (32%)]40800, Loss: 12.554381, Acc: 0.0000, Elapsed time: 26.8818s, Batches/s 3.7200 Margin: 0.35, Scale: 30.00
+[2026-01-03 21:58:52,156] [Epoch 5] GPU cache cleared at batch 2500
+[2026-01-03 21:59:11,833] Train Epoch: 5 [2570/7666 (34%)]40900, Loss: 12.596796, Acc: 0.0000, Elapsed time: 27.5031s, Batches/s 3.6360 Margin: 0.35, Scale: 30.00
+[2026-01-03 21:59:38,684] Train Epoch: 5 [2670/7666 (35%)]41000, Loss: 12.413911, Acc: 0.0000, Elapsed time: 26.8470s, Batches/s 3.7248 Margin: 0.35, Scale: 30.00
+[2026-01-03 22:00:05,414] Train Epoch: 5 [2770/7666 (36%)]41100, Loss: 12.626676, Acc: 0.0000, Elapsed time: 26.7251s, Batches/s 3.7418 Margin: 0.35, Scale: 30.00
+[2026-01-03 22:00:32,052] Train Epoch: 5 [2870/7666 (37%)]41200, Loss: 12.596370, Acc: 0.0000, Elapsed time: 26.6326s, Batches/s 3.7548 Margin: 0.35, Scale: 30.00
+[2026-01-03 22:00:58,586] Train Epoch: 5 [2970/7666 (39%)]41300, Loss: 12.539495, Acc: 0.0000, Elapsed time: 26.5304s, Batches/s 3.7693 Margin: 0.35, Scale: 30.00
+[2026-01-03 22:01:06,414] [Epoch 5] GPU cache cleared at batch 3000
+[2026-01-03 22:01:26,939] Train Epoch: 5 [3070/7666 (40%)]41400, Loss: 12.492437, Acc: 0.0000, Elapsed time: 28.3488s, Batches/s 3.5275 Margin: 0.35, Scale: 30.00
+[2026-01-03 22:01:53,516] Train Epoch: 5 [3170/7666 (41%)]41500, Loss: 12.541682, Acc: 0.0000, Elapsed time: 26.5730s, Batches/s 3.7632 Margin: 0.35, Scale: 30.00
+[2026-01-03 22:02:20,317] Train Epoch: 5 [3270/7666 (43%)]41600, Loss: 12.472427, Acc: 0.0000, Elapsed time: 26.7960s, Batches/s 3.7319 Margin: 0.35, Scale: 30.00
+[2026-01-03 22:02:47,091] Train Epoch: 5 [3370/7666 (44%)]41700, Loss: 12.447068, Acc: 0.0000, Elapsed time: 26.7698s, Batches/s 3.7356 Margin: 0.35, Scale: 30.00
+[2026-01-03 22:03:13,875] Train Epoch: 5 [3470/7666 (45%)]41800, Loss: 12.495537, Acc: 0.0000, Elapsed time: 26.7798s, Batches/s 3.7342 Margin: 0.35, Scale: 30.00
+[2026-01-03 22:03:21,715] [Epoch 5] GPU cache cleared at batch 3500
+[2026-01-03 22:03:42,185] Train Epoch: 5 [3570/7666 (47%)]41900, Loss: 12.474261, Acc: 0.0000, Elapsed time: 28.3054s, Batches/s 3.5329 Margin: 0.35, Scale: 30.00
+[2026-01-03 22:04:08,707] Train Epoch: 5 [3670/7666 (48%)]42000, Loss: 12.388557, Acc: 0.0000, Elapsed time: 26.5178s, Batches/s 3.7711 Margin: 0.35, Scale: 30.00
+[2026-01-03 22:04:35,300] Train Epoch: 5 [3770/7666 (49%)]42100, Loss: 12.351140, Acc: 0.0000, Elapsed time: 26.5887s, Batches/s 3.7610 Margin: 0.35, Scale: 30.00
+[2026-01-03 22:05:02,516] Train Epoch: 5 [3870/7666 (50%)]42200, Loss: 12.454571, Acc: 0.0000, Elapsed time: 27.2102s, Batches/s 3.6751 Margin: 0.35, Scale: 30.00
+[2026-01-03 22:05:29,235] Train Epoch: 5 [3970/7666 (52%)]42300, Loss: 12.451979, Acc: 0.0000, Elapsed time: 26.7145s, Batches/s 3.7433 Margin: 0.35, Scale: 30.00
+[2026-01-03 22:05:37,018] [Epoch 5] GPU cache cleared at batch 4000
+[2026-01-03 22:06:01,462] Train Epoch: 5 [4070/7666 (53%)]42400, Loss: 12.378954, Acc: 0.0156, Elapsed time: 32.2219s, Batches/s 3.1035 Margin: 0.35, Scale: 30.00
+[2026-01-03 22:06:27,995] Train Epoch: 5 [4170/7666 (54%)]42500, Loss: 12.474747, Acc: 0.0156, Elapsed time: 26.5286s, Batches/s 3.7695 Margin: 0.35, Scale: 30.00
+[2026-01-03 22:06:54,720] Train Epoch: 5 [4270/7666 (56%)]42600, Loss: 12.396926, Acc: 0.0000, Elapsed time: 26.7205s, Batches/s 3.7424 Margin: 0.35, Scale: 30.00
+[2026-01-03 22:07:21,537] Train Epoch: 5 [4370/7666 (57%)]42700, Loss: 12.525412, Acc: 0.0156, Elapsed time: 26.8129s, Batches/s 3.7296 Margin: 0.35, Scale: 30.00
+[2026-01-03 22:07:48,518] Train Epoch: 5 [4470/7666 (58%)]42800, Loss: 12.455445, Acc: 0.0156, Elapsed time: 26.9757s, Batches/s 3.7070 Margin: 0.35, Scale: 30.00
+[2026-01-03 22:07:56,940] [Epoch 5] GPU cache cleared at batch 4500
+[2026-01-03 22:08:43,059] Train Epoch: 5 [4570/7666 (60%)]42900, Loss: 12.307695, Acc: 0.0000, Elapsed time: 54.1127s, Batches/s 1.8480 Margin: 0.35, Scale: 30.00
+[2026-01-03 22:09:10,051] Train Epoch: 5 [4670/7666 (61%)]43000, Loss: 12.403617, Acc: 0.0000, Elapsed time: 26.6923s, Batches/s 3.7464 Margin: 0.35, Scale: 30.00
+[2026-01-03 22:09:36,903] Train Epoch: 5 [4770/7666 (62%)]43100, Loss: 12.457999, Acc: 0.0000, Elapsed time: 26.8462s, Batches/s 3.7249 Margin: 0.35, Scale: 30.00
+[2026-01-03 22:10:03,674] Train Epoch: 5 [4870/7666 (64%)]43200, Loss: 12.545510, Acc: 0.0000, Elapsed time: 26.7651s, Batches/s 3.7362 Margin: 0.35, Scale: 30.00
+[2026-01-03 22:10:30,516] Train Epoch: 5 [4970/7666 (65%)]43300, Loss: 12.537208, Acc: 0.0000, Elapsed time: 26.8381s, Batches/s 3.7260 Margin: 0.35, Scale: 30.00
+[2026-01-03 22:10:38,734] [Epoch 5] GPU cache cleared at batch 5000
+[2026-01-03 22:10:59,860] Train Epoch: 5 [5070/7666 (66%)]43400, Loss: 12.511062, Acc: 0.0000, Elapsed time: 29.3401s, Batches/s 3.4083 Margin: 0.35, Scale: 30.00
+[2026-01-03 22:11:26,527] Train Epoch: 5 [5170/7666 (67%)]43500, Loss: 12.415840, Acc: 0.0000, Elapsed time: 26.6615s, Batches/s 3.7507 Margin: 0.35, Scale: 30.00
+[2026-01-03 22:11:53,142] Train Epoch: 5 [5270/7666 (69%)]43600, Loss: 12.376778, Acc: 0.0000, Elapsed time: 26.6106s, Batches/s 3.7579 Margin: 0.35, Scale: 30.00
+[2026-01-03 22:12:19,817] Train Epoch: 5 [5370/7666 (70%)]43700, Loss: 12.616155, Acc: 0.0000, Elapsed time: 26.6705s, Batches/s 3.7495 Margin: 0.35, Scale: 30.00
+[2026-01-03 22:12:46,541] Train Epoch: 5 [5470/7666 (71%)]43800, Loss: 12.451425, Acc: 0.0000, Elapsed time: 26.7201s, Batches/s 3.7425 Margin: 0.35, Scale: 30.00
+[2026-01-03 22:12:54,381] [Epoch 5] GPU cache cleared at batch 5500
+[2026-01-03 22:13:14,241] Train Epoch: 5 [5570/7666 (73%)]43900, Loss: 12.307569, Acc: 0.0000, Elapsed time: 27.6952s, Batches/s 3.6107 Margin: 0.35, Scale: 30.00
+[2026-01-03 22:13:40,964] Train Epoch: 5 [5670/7666 (74%)]44000, Loss: 12.363312, Acc: 0.0156, Elapsed time: 26.7183s, Batches/s 3.7427 Margin: 0.35, Scale: 30.00
+[2026-01-03 22:14:08,090] Train Epoch: 5 [5770/7666 (75%)]44100, Loss: 12.411768, Acc: 0.0000, Elapsed time: 27.1209s, Batches/s 3.6872 Margin: 0.35, Scale: 30.00
+[2026-01-03 22:14:35,365] Train Epoch: 5 [5870/7666 (77%)]44200, Loss: 12.567715, Acc: 0.0000, Elapsed time: 27.2704s, Batches/s 3.6670 Margin: 0.35, Scale: 30.00
+[2026-01-03 22:15:02,271] Train Epoch: 5 [5970/7666 (78%)]44300, Loss: 12.535436, Acc: 0.0000, Elapsed time: 26.9010s, Batches/s 3.7173 Margin: 0.35, Scale: 30.00
+[2026-01-03 22:15:10,037] [Epoch 5] GPU cache cleared at batch 6000
+[2026-01-03 22:15:29,767] Train Epoch: 5 [6070/7666 (79%)]44400, Loss: 12.477174, Acc: 0.0000, Elapsed time: 27.4908s, Batches/s 3.6376 Margin: 0.35, Scale: 30.00
+[2026-01-03 22:15:56,405] Train Epoch: 5 [6170/7666 (80%)]44500, Loss: 12.392667, Acc: 0.0000, Elapsed time: 26.6335s, Batches/s 3.7547 Margin: 0.35, Scale: 30.00
+[2026-01-03 22:16:23,417] Train Epoch: 5 [6270/7666 (82%)]44600, Loss: 12.329318, Acc: 0.0000, Elapsed time: 27.0070s, Batches/s 3.7027 Margin: 0.35, Scale: 30.00
+[2026-01-03 22:16:50,074] Train Epoch: 5 [6370/7666 (83%)]44700, Loss: 12.404317, Acc: 0.0000, Elapsed time: 26.6519s, Batches/s 3.7521 Margin: 0.35, Scale: 30.00
+[2026-01-03 22:17:16,843] Train Epoch: 5 [6470/7666 (84%)]44800, Loss: 12.385013, Acc: 0.0000, Elapsed time: 26.7639s, Batches/s 3.7364 Margin: 0.35, Scale: 30.00
+[2026-01-03 22:17:24,655] [Epoch 5] GPU cache cleared at batch 6500
+[2026-01-03 22:17:44,628] Train Epoch: 5 [6570/7666 (86%)]44900, Loss: 12.364400, Acc: 0.0000, Elapsed time: 27.7806s, Batches/s 3.5996 Margin: 0.35, Scale: 30.00
+[2026-01-03 22:18:11,319] Train Epoch: 5 [6670/7666 (87%)]45000, Loss: 12.514916, Acc: 0.0000, Elapsed time: 26.6874s, Batches/s 3.7471 Margin: 0.35, Scale: 30.00
+[2026-01-03 22:18:38,048] Train Epoch: 5 [6770/7666 (88%)]45100, Loss: 12.317912, Acc: 0.0156, Elapsed time: 26.7238s, Batches/s 3.7420 Margin: 0.35, Scale: 30.00
+[2026-01-03 22:19:04,815] Train Epoch: 5 [6870/7666 (90%)]45200, Loss: 12.449991, Acc: 0.0312, Elapsed time: 26.7624s, Batches/s 3.7366 Margin: 0.35, Scale: 30.00
+[2026-01-03 22:19:31,505] Train Epoch: 5 [6970/7666 (91%)]45300, Loss: 12.330415, Acc: 0.0000, Elapsed time: 26.6849s, Batches/s 3.7474 Margin: 0.35, Scale: 30.00
+[2026-01-03 22:19:39,300] [Epoch 5] GPU cache cleared at batch 7000
+[2026-01-03 22:19:59,871] Train Epoch: 5 [7070/7666 (92%)]45400, Loss: 12.452022, Acc: 0.0000, Elapsed time: 28.3608s, Batches/s 3.5260 Margin: 0.35, Scale: 30.00
+[2026-01-03 22:20:26,741] Train Epoch: 5 [7170/7666 (94%)]45500, Loss: 12.521301, Acc: 0.0156, Elapsed time: 26.8657s, Batches/s 3.7222 Margin: 0.35, Scale: 30.00
+[2026-01-03 22:20:53,743] Train Epoch: 5 [7270/7666 (95%)]45600, Loss: 12.256885, Acc: 0.0000, Elapsed time: 26.9964s, Batches/s 3.7042 Margin: 0.35, Scale: 30.00
+[2026-01-03 22:21:20,530] Train Epoch: 5 [7370/7666 (96%)]45700, Loss: 12.284293, Acc: 0.0156, Elapsed time: 26.7712s, Batches/s 3.7354 Margin: 0.35, Scale: 30.00
+[2026-01-03 22:21:47,447] Train Epoch: 5 [7470/7666 (97%)]45800, Loss: 12.323261, Acc: 0.0000, Elapsed time: 26.9121s, Batches/s 3.7158 Margin: 0.35, Scale: 30.00
+[2026-01-03 22:21:55,343] [Epoch 5] GPU cache cleared at batch 7500
+[2026-01-03 22:22:16,123] Train Epoch: 5 [7570/7666 (99%)]45900, Loss: 12.360754, Acc: 0.0000, Elapsed time: 28.6705s, Batches/s 3.4879 Margin: 0.35, Scale: 30.00
+[2026-01-03 22:22:41,827] [Epoch 5] GPU cache cleared after training
+[2026-01-03 22:22:41,827] [Epoch 5] Training completed, starting evaluation...
+[2026-01-03 22:22:41,828] [Eval] Starting evaluation, total pairs: 6000, batches: 12
+[2026-01-03 22:22:43,437] [Eval] Processing batch 1/12, progress: 0/6000
+[2026-01-03 22:24:15,502] [Eval] Processing batch 12/12, progress: 5632/6000
+[2026-01-03 22:24:34,211] [Eval] Feature extraction completed, time: 112.38s
+[2026-01-03 22:24:52,406] Clean_LFW_ACC=0.9425 std=0.0097 thd=0.4650 time_used=2.1763 mins
+[2026-01-03 22:25:10,572] Occ_LFW_ACC=0.7025 std=0.0183 thd=0.2820 time_used=2.4790 mins
+[2026-01-03 22:25:10,577] Occ: far 0.0001 leads to tar 0.0837
+[2026-01-03 22:25:10,582] [Epoch 5] Evaluation completed: Clean Acc: 0.9425, Occ Acc: 0.7025
+[2026-01-03 22:25:10,632] [Epoch 5] GPU cache cleared after evaluation
+[2026-01-03 22:25:10,633] current best accuracy 0.94400
+[2026-01-03 22:25:10,633] saving checkpoint to output\WebFace\LResNet50E_IR_Occ_CBAM_CosMargin-Clean\CASIA-112x96-LMDB-pattern_4-weight_10.0-lr_0.1-optim_sgd-pretrained_0_factor_1
+[2026-01-03 22:25:12,322] [Epoch 5] Checkpoint saved, time: 1.69s
+[2026-01-03 22:25:12,323] 
+============================================================
+[2026-01-03 22:25:12,323] [Epoch 6/39] Starting...
+[2026-01-03 22:25:12,323] ============================================================
+[2026-01-03 22:25:12,325] [Epoch 6] Starting training, total batches: 7666
+[2026-01-03 22:25:12,325] [Epoch 6] Device: cuda:0
+[2026-01-03 22:25:12,326] [Epoch 6] GPU cache will be cleared every 100 batches
+[2026-01-03 22:25:12,529] [Epoch 6] Loading first batch...
+[2026-01-03 22:25:12,530] [Epoch 6] Data loaded! Shape: torch.Size([64, 3, 112, 96]), Time: 0.00s
+[2026-01-03 22:25:12,532] [Epoch 6] Data moved to device! Time: 0.00s
+[2026-01-03 22:25:12,532] [Epoch 6] Starting model forward pass...
+[2026-01-03 22:25:12,600] [Epoch 6] Model forward pass completed! Time: 0.07s
+[2026-01-03 22:25:12,601] [Epoch 6] Computing classifier output...
+[2026-01-03 22:25:12,768] [Epoch 6] Loss computed! Loss: 12.2541, Time: 0.17s
+[2026-01-03 22:25:12,768] [Epoch 6] Starting backward pass...
+[2026-01-03 22:25:12,769] [Epoch 6] Optimizer zero_grad completed! Time: 0.00s
+[2026-01-03 22:25:12,770] [Epoch 6] Starting loss.backward()...
+[2026-01-03 22:25:12,811] [Epoch 6] Backward pass completed! Time: 0.04s
+[2026-01-03 22:25:12,811] [Epoch 6] Starting optimizer.step()...
+[2026-01-03 22:25:12,816] [Epoch 6] Optimizer step completed! Time: 0.01s
+[2026-01-03 22:25:13,042] [Epoch 6] First batch completed! Loss: 12.2541, Processing batch 1/7666...
+[2026-01-03 22:25:13,042] [Epoch 6] Total time for first batch: 0.72s
+[2026-01-03 22:25:15,300] Train Epoch: 6 [004/7666 (0%)]46000, Loss: 11.898400, Acc: 0.0000, Elapsed time: 2.9745s, Batches/s 1.6810 Margin: 0.35, Scale: 30.00

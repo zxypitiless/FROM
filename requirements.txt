@@ -1,0 +1,12 @@
+# FROM项目依赖包
+pyyaml>=6.0
+easydict>=1.13
+tensorboardX>=2.6
+lmdb>=1.7
+pyarrow>=22.0
+pillow>=11.0
+six>=1.17
+numpy>=1.20
+torch>=1.10
+torchvision>=0.11
+

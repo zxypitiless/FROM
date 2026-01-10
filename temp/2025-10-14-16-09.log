@@ -1,0 +1,113 @@
+[2025-10-14 16:09:27,835] Configs: 
+{
+    "CUDNN": {
+        "BENCHMARK": true,
+        "DETERMINISTIC": false,
+        "ENABLED": true
+    },
+    "DATASET": {
+        "IS_GRAY": false,
+        "LFW_CLASS": 6000,
+        "LFW_OCC_PATH": "data/datasets/lfw-occ/lfw-112X96-factor2.0/",
+        "LFW_PAIRS": "data/datasets/lfw-occ/pairs.txt",
+        "LFW_PATH": "data/datasets/lfw-occ/lfw-112X96/",
+        "LMDB_FILE": "data/datasets/faces_webface_112x112/temp/train.lmdb",
+        "MFR2_PAIRS": "data/datasets/pairs.txt",
+        "MFR2_PATH": "data/datasets/MFR2_Align_112x96/",
+        "NUM_CLASS": 10572,
+        "OLFW_PAIRS": "data/datasets/O_LFW/O_O_Align_112x96/O_O_Flag_LR.txt",
+        "OLFW_PATH": "data/datasets/O_LFW/O_O_Align_112x96/",
+        "RMFD_PAIRS": "data/datasets/RMFD/masked_pairs.txt",
+        "RMFD_PATH": "data/datasets/RMFD/masked_whn_algin_112x96_clean/",
+        "ROOT": "data/datasets/",
+        "ROT_FACTOR": 0,
+        "SCALE_FACTOR": 0,
+        "TEST_DATASET": "LFW",
+        "TRAIN_DATASET": "WebFace"
+    },
+    "LOSS": {
+        "TYPE": "CosMargin",
+        "WEIGHT_DIFF": 0,
+        "WEIGHT_MASK": 100,
+        "WEIGHT_PRED": 10
+    },
+    "NETWORK": {
+        "FACTOR": 1,
+        "IMAGE_SIZE": [
+            112,
+            96
+        ],
+        "PRETRAINED": true,
+        "WEIGHT_FC": "",
+        "WEIGHT_MODEL": ""
+    },
+    "TEST": {
+        "BATCH_SIZE": 128,
+        "MODE": "Mask",
+        "MODEL_FILE": "",
+        "SHUFFLE": false,
+        "STATE": "",
+        "WORKERS": 8
+    },
+    "TRAIN": {
+        "ABLATION": false,
+        "BACKBONE_MODEL": "LResNet50E_IR",
+        "BATCH_SIZE": 128,
+        "BINARY_THRES": 0,
+        "END_EPOCH": 40,
+        "GAMMA1": 0.99,
+        "GAMMA2": 0.0,
+        "GPUS": "0",
+        "IOU": [
+            0.2,
+            0.8
+        ],
+        "LOG_DIR": "log",
+        "LR": 0.001,
+        "LR_FACTOR": 0.1,
+        "LR_FREEZE": 0.1,
+        "LR_STEP": [
+            10,
+            25
+        ],
+        "MODE": "Mask",
+        "MODEL": "LResNet50E_IR_FPN",
+        "MOMENTUM": 0.9,
+        "NESTEROV": false,
+        "NUM_MASK": 226,
+        "OPTIMIZER": "sgd",
+        "OUTPUT_DIR": "output",
+        "PATTERN": 5,
+        "PRINT_FREQ": 100,
+        "RESUME": "",
+        "RESUME_FC": "",
+        "SHUFFLE": true,
+        "SOFT_BINARY": 0,
+        "START_EPOCH": 0,
+        "WD": 0.0005,
+        "WORKERS": 8
+    }
+}
+[2025-10-14 16:09:27,836] Args: 
+{
+    "batch_size": 128,
+    "binary_thres": null,
+    "cfg": "experiments/CASIA-112x96-LMDB-Mask.yaml",
+    "debug": 1,
+    "factor": null,
+    "gpus": "0",
+    "model": "LResNet50E_IR_FPN",
+    "pattern": 5,
+    "pretrained": null,
+    "ratio": 3,
+    "soft_binary": null,
+    "workers": null
+}
+[2025-10-14 16:09:51,317] using model:pretrained/model_p5_w1_9938_9470_6503.pth.tar, indicator:FROM
+[2025-10-14 16:11:18,158] Clean_LFW_ACC=0.9938 std=0.0039 thd=0.3000 time_used=1.3942 mins
+[2025-10-14 16:11:31,285] Occ_LFW_ACC=0.9460 std=0.0071 thd=0.2105 time_used=1.6130 mins
+[2025-10-14 16:11:31,293] Occ: far 0.0001 leads to tar 0.6207
+[2025-10-14 16:11:32,192] using model:pretrained/model_p4_baseline_9938_8205_3610.pth.tar, indicator:Baseline
+[2025-10-14 16:12:53,535] Clean_LFW_ACC=0.9940 std=0.0025 thd=0.2900 time_used=1.3073 mins
+[2025-10-14 16:13:06,578] Occ_LFW_ACC=0.8195 std=0.0241 thd=0.1290 time_used=1.5247 mins
+[2025-10-14 16:13:06,584] Occ: far 0.0001 leads to tar 0.3537
